@@ -4,6 +4,8 @@ export type Testimonial = {
   author: string;
   /** Year the student joined, e.g. "2024". */
   since: string;
+  /** Invented text, not from a real student. Shows the "Exemplo" label. */
+  sample?: boolean;
 };
 
 // TODO: placeholders in brackets. Replace them with quotes that real students

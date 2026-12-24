@@ -1,3 +1,4 @@
+import { Badge } from "@/components/ui/badge";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import {
   Carousel,
@@ -31,13 +32,18 @@ export function TestimonialsSection() {
         className="mt-8"
       >
         <CarouselContent>
-          {testimonials.map(({ id, quote, author, since }) => (
+          {testimonials.map(({ id, quote, author, since, sample }) => (
             <CarouselItem
               key={id}
               className="basis-[88%] sm:basis-[60%] lg:basis-[38%]"
             >
               <Card className="h-full bg-muted px-3 ring-0">
                 <CardContent className="flex-1">
+                  {sample && (
+                    <Badge variant="outline" className="mb-3">
+                      Exemplo
+                    </Badge>
+                  )}
                   <blockquote className="text-base leading-relaxed">
                     “{quote}”
                   </blockquote>
