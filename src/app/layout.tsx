@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Poppins } from "next/font/google";
+import { SiteFooter } from "@/components/site-footer";
 import "./globals.css";
 
 const poppins = Poppins({
@@ -16,8 +17,17 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="pt-BR" className={`${poppins.variable} h-full antialiased`}>
-      <body className="min-h-full flex flex-col">{children}</body>
+    // The data attribute makes Next.js skip the smooth scroll when the route
+    // changes, so it only applies to links to a section of the same page.
+    <html
+      lang="pt-BR"
+      data-scroll-behavior="smooth"
+      className={`${poppins.variable} h-full antialiased motion-safe:scroll-smooth`}
+    >
+      <body className="min-h-full flex flex-col">
+        {children}
+        <SiteFooter />
+      </body>
     </html>
   );
 }
