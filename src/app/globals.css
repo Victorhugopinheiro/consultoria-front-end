@@ -10,10 +10,20 @@
   --color-foreground: var(--foreground);
   --font-sans: var(--font-poppins);
 
-  /* Brand colors, sampled from the Marcos Correia logo */
+  /* Sampled from the Marcos Correia logo */
   --color-ink: #1b1b1b;
-  --color-brand: #0055ff;
-  --color-brand-dark: #0043cc;
+
+  /* Brand blues */
+  --color-brand: #0569e6;
+  --color-brand-royal: #1f3fd1;
+  --color-brand-navy: #0c1a38;
+  --color-brand-electric: #0b4bff;
+  --color-brand-sky: #5bb4f0;
+  --color-brand-petrol: #07324f;
+  --color-brand-steel: #3f5f7f;
+
+  /* Hover state for brand surfaces */
+  --color-brand-dark: #1f3fd1;
 }
 
 body {
