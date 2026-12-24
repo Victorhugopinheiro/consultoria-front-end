@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { SmoothScrollLink } from "@/components/smooth-scroll-link";
 
 type TeamSectionProps = {
   /** Destination of the call to action, e.g. a WhatsApp link or a section id. */
@@ -64,7 +65,7 @@ export function TeamSection({ ctaHref }: TeamSectionProps) {
           <strong>o que você treina e o que você come seguem juntos.</strong>
         </p>
 
-        <a
+        <SmoothScrollLink
           href={ctaHref}
           className="mt-8 inline-flex min-h-13 w-full items-center justify-center gap-2 rounded-md bg-brand px-8 text-base font-semibold text-white transition-colors hover:bg-brand-dark focus-visible:outline-3 focus-visible:outline-offset-3 focus-visible:outline-brand sm:w-auto"
         >
@@ -81,7 +82,7 @@ export function TeamSection({ ctaHref }: TeamSectionProps) {
           >
             <path d="m9 5 7 7-7 7" />
           </svg>
-        </a>
+        </SmoothScrollLink>
       </div>
 
       {/* The blue shape is part of the photo, which has a pure white background:
