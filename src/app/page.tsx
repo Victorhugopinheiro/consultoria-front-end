@@ -1,5 +1,6 @@
 import { AboutSection } from "@/components/about-section";
 import { EvolutionsSection } from "@/components/evolutions-section";
+import { FaqSection } from "@/components/faq-section";
 import { FeaturesSection } from "@/components/features-section";
 import { HeroBanner } from "@/components/hero-banner";
 import { HowItWorksSection } from "@/components/how-it-works-section";
@@ -16,6 +17,7 @@ export default function Home() {
       <HowItWorksSection ctaHref="#planos" />
       <EvolutionsSection />
       <TestimonialsSection />
+      <FaqSection />
     </main>
   );
 }
