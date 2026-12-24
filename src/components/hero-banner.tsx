@@ -1,7 +1,7 @@
 import Image from "next/image";
 
 type HeroBannerProps = {
-  /** Destination of the call to action, e.g. a WhatsApp link or a section id. */
+  /** WhatsApp link of the call to action. Opens in a new tab. */
   ctaHref: string;
 };
 
@@ -58,14 +58,17 @@ export function HeroBanner({ ctaHref }: HeroBannerProps) {
               Um plano de treino que cabe na sua rotina.
             </h1>
             <p className="mt-4 max-w-[40ch] text-base leading-relaxed text-ink/80 md:mt-5 lg:text-lg">
-              Consultoria com o treinador Marcos Correia para quem quer começar
-              a treinar ou voltar a evoluir.
+              Treino individual com o treinador Marcos Correia, para quem quer
+              começar a treinar ou voltar a evoluir.
             </p>
             <a
               href={ctaHref}
+              target="_blank"
+              rel="noopener noreferrer"
               className="mt-6 inline-flex min-h-13 w-full items-center justify-center rounded-full bg-brand px-8 text-base font-semibold text-white transition-colors hover:bg-brand-dark focus-visible:outline-3 focus-visible:outline-offset-3 focus-visible:outline-brand sm:w-auto md:mt-8"
             >
-              Quero treinar com o Marcos
+              Quero treino individual
+              <span className="sr-only"> pelo WhatsApp (abre em nova aba)</span>
             </a>
           </div>
         </div>

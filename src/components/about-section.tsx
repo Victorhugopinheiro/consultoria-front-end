@@ -1,7 +1,7 @@
 import Image from "next/image";
 
 type AboutSectionProps = {
-  /** Destination of the call to action, e.g. a WhatsApp link or a section id. */
+  /** WhatsApp link of the call to action. Opens in a new tab. */
   ctaHref: string;
 };
 
@@ -79,9 +79,12 @@ export function AboutSection({ ctaHref }: AboutSectionProps) {
 
         <a
           href={ctaHref}
+          target="_blank"
+          rel="noopener noreferrer"
           className="mt-8 inline-flex min-h-13 w-full items-center justify-center gap-2 rounded-md bg-brand px-8 text-base font-semibold text-white transition-colors hover:bg-brand-dark focus-visible:outline-3 focus-visible:outline-offset-3 focus-visible:outline-brand sm:w-auto"
         >
-          Quero treinar com o Marcos
+          Quero a consultoria
+          <span className="sr-only"> pelo WhatsApp (abre em nova aba)</span>
           <svg
             aria-hidden="true"
             viewBox="0 0 24 24"
